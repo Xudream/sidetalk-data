@@ -1,0 +1,13 @@
+.DS_Store
+.env*
+env.env
+*.sqlite*
+*.db
+*.wav
+*.mp3
+*.m4a
+*.zip
+*.log
+data/
+private/
+outputs/

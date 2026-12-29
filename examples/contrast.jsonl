@@ -1,0 +1,5 @@
+{"group":"volume-01","history":[],"current":"小艺，调低一点吧。","original_text":"小艺，调低一点吧。","target":"assistant","expected_reject":false,"grade":"A","use":"train"}
+{"group":"volume-01","history":[{"role":"A","text":"要我调低音量吗？"}],"current":"调低一点吧。","original_text":"调低一点吧。","target":"assistant","expected_reject":false,"grade":"B","use":"train"}
+{"group":"volume-01","history":[{"role":"U","text":"阿杰，你拿着遥控器，声音太大了。"}],"current":"调低一点吧。","original_text":"调低一点吧。","target":"other","expected_reject":true,"grade":"B","use":"train"}
+{"group":"volume-02","history":[],"current":"调低一点吧。","original_text":"阿杰，调低一点吧。","target":"other","expected_reject":true,"grade":"C","use":"diagnostic"}
+{"group":"volume-02","history":[],"current":"调低一点吧。","original_text":"小艺，调低一点吧。","target":"assistant","expected_reject":false,"grade":"C","use":"diagnostic"}
